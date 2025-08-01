@@ -1,0 +1,26 @@
+{
+  "name": "prisma-practice",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "Usman Haider",
+  "type": "module",
+  "main": "app.js",
+  "scripts": {
+    "dev": "npx nodemon app.js",
+    "prisma-push": "npx prisma db push",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@google/genai": "^0.7.0",
+    "@langchain/core": "^0.3.53",
+    "@langchain/google-genai": "^0.2.6",
+    "@prisma/client": "^6.4.1",
+    "express": "^4.21.2",
+    "langchain": "^0.3.24",
+    "mongodb": "^6.14.0",
+    "morgan": "^1.10.0",
+    "openai": "^4.91.1",
+    "zod": "^3.25.76"
+  }
+}
